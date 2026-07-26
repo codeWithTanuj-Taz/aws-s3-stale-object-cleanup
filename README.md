@@ -83,11 +83,13 @@ Give a name to the Bucket
 <img width="940" height="389" alt="Screenshot 2026-07-21 175118" src="https://github.com/user-attachments/assets/45c32fe1-8970-44f5-8f51-56c17d250679" />
 Click create Bucket
 <img width="946" height="561" alt="Screenshot 2026-07-21 175315" src="https://github.com/user-attachments/assets/3f158b64-ceec-445c-be35-485f903eee74" />
-Select the bucket created and open it.<img width="959" height="444" alt="Screenshot 2026-07-21 180926" src="https://github.com/user-attachments/assets/ef6d698f-c9e1-4502-b582-f3bcec69ca15" />
+Select the bucket created and open it.
+<img width="956" height="308" alt="Screenshot 2026-07-21 175553" src="https://github.com/user-attachments/assets/e9a7160b-608a-4634-96f2-9a109436b028" />
 <img width="947" height="299" alt="Screenshot 2026-07-21 175618" src="https://github.com/user-attachments/assets/49dc8720-2ff2-4f71-bf8c-a37175b31428" />
 
-<img width="956" height="308" alt="Screenshot 2026-07-21 175553" src="https://github.com/user-attachments/assets/e9a7160b-608a-4634-96f2-9a109436b028" />
 Upload files in the bucket
+<img width="959" height="444" alt="Screenshot 2026-07-21 180926" src="https://github.com/user-attachments/assets/ef6d698f-c9e1-4502-b582-f3bcec69ca15" />
+
 
 ---
 
